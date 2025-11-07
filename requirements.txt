@@ -1,0 +1,12 @@
+# Requirements for BPE Tokenizer Project
+
+# Core dependencies
+# Python 3.7+ is required (uses standard library only)
+
+# Optional dependencies for enhanced functionality
+# numpy>=1.19.0  # For faster operations (if needed)
+# tqdm>=4.62.0   # For progress bars during training (if needed)
+
+# Note: This implementation uses only Python standard library
+# No external packages are required for basic functionality
+

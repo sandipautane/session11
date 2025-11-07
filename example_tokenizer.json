@@ -1,0 +1,420 @@
+{
+  "vocab_size": 500,
+  "unk_token": "<UNK>",
+  "vocab": {
+    "<PAD>": 0,
+    "<UNK>": 1,
+    "<BOS>": 2,
+    "<EOS>": 3,
+    "</w>": 4,
+    "B": 5,
+    "E": 6,
+    "H": 7,
+    "M": 8,
+    "P": 9,
+    "T": 10,
+    "a": 11,
+    "b": 12,
+    "c": 13,
+    "d": 14,
+    "e": 15,
+    "g": 16,
+    "h": 17,
+    "i": 18,
+    "k": 19,
+    "l": 20,
+    "m": 21,
+    "n": 22,
+    "o": 23,
+    "p": 24,
+    "r": 25,
+    "s": 26,
+    "t": 27,
+    "u": 28,
+    "w": 29,
+    "z": 30,
+    "s</w>": 31,
+    "is</w>": 32,
+    "ni": 33,
+    "or": 34,
+    "d</w>": 35,
+    "ok": 36,
+    "oke": 37,
+    "okeni": 38,
+    "okeniz": 39,
+    "el": 40,
+    "wor": 41,
+    "a</w>": 42,
+    "t</w>": 43,
+    "okeniza": 44,
+    "okenizat": 45,
+    "okenizati": 46,
+    "okenizatio": 47,
+    "okenization": 48,
+    "okenization</w>": 49,
+    "e</w>": 50,
+    "Hel": 51,
+    "Hell": 52,
+    "Hello": 53,
+    "Hello</w>": 54,
+    "worl": 55,
+    "world</w>": 56,
+    "Th": 57,
+    "This</w>": 58,
+    "te": 59,
+    "tes": 60,
+    "test</w>": 61,
+    "Tokenization</w>": 62,
+    "im": 63,
+    "imp": 64,
+    "impor": 65,
+    "import": 66,
+    "importa": 67,
+    "importan": 68,
+    "important</w>": 69,
+    "BP": 70,
+    "BPE": 71,
+    "BPE</w>": 72,
+    "su": 73,
+    "sub": 74,
+    "subwor": 75,
+    "subword</w>": 76,
+    "tokenization</w>": 77,
+    "me": 78,
+    "met": 79,
+    "meth": 80,
+    "metho": 81,
+    "method</w>": 82,
+    "Ma": 83,
+    "Mac": 84,
+    "Mach": 85,
+    "Machi": 86,
+    "Machin": 87,
+    "Machine</w>": 88,
+    "le": 89,
+    "lea": 90,
+    "lear": 91,
+    "learni": 92,
+    "learnin": 93,
+    "learning": 94,
+    "learning</w>": 95,
+    "mo": 96,
+    "mod": 97,
+    "model": 98,
+    "models</w>": 99,
+    "us": 100,
+    "use</w>": 101,
+    "tokeniz": 102,
+    "tokenize": 103,
+    "tokenizer": 104,
+    "tokenizers</w>": 105
+  },
+  "merges": [
+    [
+      "s",
+      "</w>"
+    ],
+    [
+      "i",
+      "s</w>"
+    ],
+    [
+      "n",
+      "i"
+    ],
+    [
+      "o",
+      "r"
+    ],
+    [
+      "d",
+      "</w>"
+    ],
+    [
+      "o",
+      "k"
+    ],
+    [
+      "ok",
+      "e"
+    ],
+    [
+      "oke",
+      "ni"
+    ],
+    [
+      "okeni",
+      "z"
+    ],
+    [
+      "e",
+      "l"
+    ],
+    [
+      "w",
+      "or"
+    ],
+    [
+      "a",
+      "</w>"
+    ],
+    [
+      "t",
+      "</w>"
+    ],
+    [
+      "okeniz",
+      "a"
+    ],
+    [
+      "okeniza",
+      "t"
+    ],
+    [
+      "okenizat",
+      "i"
+    ],
+    [
+      "okenizati",
+      "o"
+    ],
+    [
+      "okenizatio",
+      "n"
+    ],
+    [
+      "okenization",
+      "</w>"
+    ],
+    [
+      "e",
+      "</w>"
+    ],
+    [
+      "H",
+      "el"
+    ],
+    [
+      "Hel",
+      "l"
+    ],
+    [
+      "Hell",
+      "o"
+    ],
+    [
+      "Hello",
+      "</w>"
+    ],
+    [
+      "wor",
+      "l"
+    ],
+    [
+      "worl",
+      "d</w>"
+    ],
+    [
+      "T",
+      "h"
+    ],
+    [
+      "Th",
+      "is</w>"
+    ],
+    [
+      "t",
+      "e"
+    ],
+    [
+      "te",
+      "s"
+    ],
+    [
+      "tes",
+      "t</w>"
+    ],
+    [
+      "T",
+      "okenization</w>"
+    ],
+    [
+      "i",
+      "m"
+    ],
+    [
+      "im",
+      "p"
+    ],
+    [
+      "imp",
+      "or"
+    ],
+    [
+      "impor",
+      "t"
+    ],
+    [
+      "import",
+      "a"
+    ],
+    [
+      "importa",
+      "n"
+    ],
+    [
+      "importan",
+      "t</w>"
+    ],
+    [
+      "B",
+      "P"
+    ],
+    [
+      "BP",
+      "E"
+    ],
+    [
+      "BPE",
+      "</w>"
+    ],
+    [
+      "s",
+      "u"
+    ],
+    [
+      "su",
+      "b"
+    ],
+    [
+      "sub",
+      "wor"
+    ],
+    [
+      "subwor",
+      "d</w>"
+    ],
+    [
+      "t",
+      "okenization</w>"
+    ],
+    [
+      "m",
+      "e"
+    ],
+    [
+      "me",
+      "t"
+    ],
+    [
+      "met",
+      "h"
+    ],
+    [
+      "meth",
+      "o"
+    ],
+    [
+      "metho",
+      "d</w>"
+    ],
+    [
+      "M",
+      "a"
+    ],
+    [
+      "Ma",
+      "c"
+    ],
+    [
+      "Mac",
+      "h"
+    ],
+    [
+      "Mach",
+      "i"
+    ],
+    [
+      "Machi",
+      "n"
+    ],
+    [
+      "Machin",
+      "e</w>"
+    ],
+    [
+      "l",
+      "e"
+    ],
+    [
+      "le",
+      "a"
+    ],
+    [
+      "lea",
+      "r"
+    ],
+    [
+      "lear",
+      "ni"
+    ],
+    [
+      "learni",
+      "n"
+    ],
+    [
+      "learnin",
+      "g"
+    ],
+    [
+      "learning",
+      "</w>"
+    ],
+    [
+      "m",
+      "o"
+    ],
+    [
+      "mo",
+      "d"
+    ],
+    [
+      "mod",
+      "el"
+    ],
+    [
+      "model",
+      "s</w>"
+    ],
+    [
+      "u",
+      "s"
+    ],
+    [
+      "us",
+      "e</w>"
+    ],
+    [
+      "t",
+      "okeniz"
+    ],
+    [
+      "tokeniz",
+      "e"
+    ],
+    [
+      "tokenize",
+      "r"
+    ],
+    [
+      "tokenizer",
+      "s</w>"
+    ]
+  ],
+  "special_tokens": {
+    "<PAD>": 0,
+    "<UNK>": 1,
+    "<BOS>": 2,
+    "<EOS>": 3
+  }
+}
